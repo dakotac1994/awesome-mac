@@ -4,7 +4,7 @@
 
 Every entry was checked against its official site, docs, or repo on **2026-10-06**. Entries that could not be verified on an official source carry an honest `verified: false` flag in the machine-readable catalog ([`data/apps.json`](data/apps.json)) instead of a guessed description; license terms are quoted from official repos/pages, never inferred.
 
-**71 apps** across **11 categories** · 71 verified · 24 open-source.
+**72 apps** across **11 categories** · 72 verified · 24 open-source.
 
 ## Contents
 
@@ -90,6 +90,7 @@ Image and video editors, screen recorders, media players, and design tools.
 | [OBS Studio](https://obsproject.com) | The industry-standard free and open-source app for screen recording and live streaming. Its scene composition, multi-track audio routing, and plugin ecosystem make it the default capture tool for tutorials and creators. | GPL-2.0 / Open source | Yes | No |
 | [Shottr](https://shottr.cc/) | A tiny, blazing-fast screenshot utility built for designers and pixel-perfectionists. Its scrolling captures, OCR, annotation, and pixel ruler beat the built-in macOS tool at a fraction of competitors' prices. | Freemium | No | Yes |
 | [Sketch](https://www.sketch.com/pricing/) | The Mac-native UI/UX design platform that defined the modern interface design workflow, with symbols, prototyping, and developer handoff. Available as a per-editor subscription or a $120 Mac-only one-time license. | Subscription | No | Yes |
+| [XShots](https://selfark.com/xshots/) | Native macOS app for designing, localizing and batch-exporting app-store screenshot sets; macOS 14+ (translation 15+), one-time three-day trial, then US$0.99 for seven non-renewing days or US$19.99 lifetime (regional prices vary). | Paid (one-time) | No | Yes |
 
 ## Security & privacy
 
