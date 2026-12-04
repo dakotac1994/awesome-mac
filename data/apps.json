@@ -827,5 +827,16 @@
     "native": true,
     "verified": true,
     "verified_on": "2026-12-16"
+  },
+  {
+    "name": "XShots",
+    "description": "Design, localize, and batch-export App Store screenshots on a continuous canvas.",
+    "category": "media-design",
+    "homepage": "https://selfark.com/xshots/",
+    "license": "Commercial",
+    "pricing": "Paid (one-time)",
+    "native": true,
+    "verified": true,
+    "verified_on": "2026-12-04"
   }
 ]

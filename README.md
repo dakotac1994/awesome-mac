@@ -4,7 +4,7 @@
 
 Every entry was checked against its official site, docs, or repo between **2026-10-06** and **2026-12-16** (each entry's `verified_on` date is in the catalog). Entries that could not be verified on an official source carry an honest `verified: false` flag in the machine-readable catalog ([`data/apps.json`](data/apps.json)) instead of a guessed description; license terms are quoted from official repos/pages, never inferred.
 
-**73 apps** across **11 categories** · 73 verified · 26 open-source.
+**74 apps** across **11 categories** · 74 verified · 26 open-source.
 
 > Only want open-source apps? See the sister list [Awesome OSS macOS](https://github.com/Awesome-llms-labs/awesome-oss-macos): 135 open-source Mac apps, every license verified.
 
@@ -93,6 +93,7 @@ Image and video editors, screen recorders, media players, and design tools.
 | [OBS Studio](https://obsproject.com) | The industry-standard free and open-source app for screen recording and live streaming. Its scene composition, multi-track audio routing, and plugin ecosystem make it the default capture tool for tutorials and creators. | GPL-2.0 / Open source | Yes | No |
 | [Shottr](https://shottr.cc/) | A tiny, blazing-fast screenshot utility built for designers and pixel-perfectionists. Its scrolling captures, OCR, annotation, and pixel ruler beat the built-in macOS tool at a fraction of competitors' prices. | Freemium | No | Yes |
 | [Sketch](https://www.sketch.com/pricing/) | The Mac-native UI/UX design platform that defined the modern interface design workflow, with symbols, prototyping, and developer handoff. Available as a per-editor subscription or a $120 Mac-only one-time license. | Subscription | No | Yes |
+| [XShots](https://selfark.com/xshots/) | Design, localize, and batch-export App Store screenshots on a continuous canvas. | Paid (one-time) | No | Yes |
 
 ## Security & privacy
 
