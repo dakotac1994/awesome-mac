@@ -4,7 +4,7 @@
 
 Every entry was checked against its official site, docs, or repo on **2026-10-06**. Entries that could not be verified on an official source carry an honest `verified: false` flag in the machine-readable catalog ([`data/apps.json`](data/apps.json)) instead of a guessed description; license terms are quoted from official repos/pages, never inferred.
 
-**71 apps** across **11 categories** · 71 verified · 24 open-source.
+**72 apps** across **11 categories** · 72 verified · 25 open-source.
 
 ## Contents
 
@@ -116,6 +116,7 @@ AI chat clients, local-model tools, and AI writing/transcription assistants with
 | [Jan](https://jan.ai) | The open-source, fully offline ChatGPT alternative that runs local models via llama.cpp in a polished desktop UI. Notable for its OpenAI-compatible local API, MCP support, and optional cloud bridges. | Apache-2.0 / Open source | Yes | No |
 | [LM Studio](https://lmstudio.ai) | The most approachable way to discover, download, and chat with local LLMs on your Mac — no terminal required. Free for personal and commercial use, with a Hugging Face model catalog and OpenAI-compatible local server. | Free | No | No |
 | [MacWhisper](https://macwhisper.com/) | A local-first transcription powerhouse by indie dev Jordi Bruin, running Whisper and Parakeet models on-device for files, meetings, and system-wide dictation. Free tier is generous; Pro is a one-time purchase with lifetime updates. | Freemium | No | Yes |
+| [Orkas](https://orkas.ai/?source=gh_dakota_mac) | Local-first desktop AI workspace that coordinates specialist agents around project files and produces editable reports and presentations, with built-in model access or your own provider keys. | MIT / Open source | Yes | No |
 | [Polisher](https://github.com/dakotac1994/polisher) | Aaron Cross's free, local-first macOS writing assistant: system-wide proofreading, rewriting, inline suggestions, and autocomplete powered by an embedded local model. Fully private — no cloud, no subscriptions. | MIT / Open source | Yes | Yes |
 | [Superwhisper](https://superwhisper.com/) | System-wide AI voice dictation for Mac that types into any app, with context-aware modes and on-device models for offline privacy. Free tier never expires; Pro adds cloud models, file transcription, and meeting recording. | Freemium | No | Yes |
 

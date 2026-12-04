@@ -799,5 +799,17 @@
     "native": true,
     "verified": true,
     "verified_on": "2026-10-06"
+  },
+  {
+    "name": "Orkas",
+    "description": "Local-first desktop AI workspace that coordinates specialist agents around project files and produces editable reports and presentations, with built-in model access or your own provider keys.",
+    "category": "ai-powered",
+    "homepage": "https://orkas.ai/?source=gh_dakota_mac",
+    "repo": "https://github.com/Orkas-AI/Orkas",
+    "license": "MIT",
+    "pricing": "Open source",
+    "native": false,
+    "verified": true,
+    "verified_on": "2026-12-04"
   }
 ]
