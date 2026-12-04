@@ -799,5 +799,16 @@
     "native": true,
     "verified": true,
     "verified_on": "2026-10-06"
+  },
+  {
+    "name": "XShots",
+    "description": "Native macOS app for designing, localizing and batch-exporting app-store screenshot sets; macOS 14+ (translation 15+), one-time three-day trial, then US$0.99 for seven non-renewing days or US$19.99 lifetime (regional prices vary).",
+    "category": "media-design",
+    "homepage": "https://selfark.com/xshots/",
+    "license": "Commercial",
+    "pricing": "Paid (one-time)",
+    "native": true,
+    "verified": true,
+    "verified_on": "2026-12-04"
   }
 ]
