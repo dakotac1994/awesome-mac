@@ -4,7 +4,7 @@
 
 Every entry was checked against its official site, docs, or repo on **2026-10-06**. Entries that could not be verified on an official source carry an honest `verified: false` flag in the machine-readable catalog ([`data/apps.json`](data/apps.json)) instead of a guessed description; license terms are quoted from official repos/pages, never inferred.
 
-**71 apps** across **11 categories** · 71 verified · 24 open-source.
+**74 apps** across **11 categories** · 74 verified · 24 open-source.
 
 ## Contents
 
@@ -63,6 +63,8 @@ Menu-bar organizers, clipboard managers, automation, and screenshot tools that m
 | [Ice](https://github.com/jordanbaird/Ice) | Free, open-source menu bar manager for macOS (GPL-3.0) that hides and organizes menu bar icons. Adds a second 'Ice Bar' for notched MacBooks. | GPL-3.0 / Open source | Yes | Yes |
 | [Keyboard Maestro](https://www.keyboardmaestro.com) | Powerful macro and automation tool for macOS that can control nearly any app via hotkeys, triggers, and scripts. One-time purchase. | Paid (one-time) | No | Yes |
 | [Maccy](https://maccy.app) | Lightweight, open-source clipboard manager for macOS written natively in Swift. Keeps a searchable history of everything you copy. | MIT / Open source | Yes | Yes |
+| [Magic Dock](https://magicdock.app/) | Replaces the macOS Dock with customizable themes, widgets and desktop pets. | Paid (one-time) | No | Yes |
+| [NotchNook Pro](https://getnotchnook.com/) | Adds media controls, a file tray, notes, timers and coding-agent status to the top of the Mac screen. | Paid (one-time) | No | Yes |
 
 ## Window management
 
@@ -87,6 +89,7 @@ Image and video editors, screen recorders, media players, and design tools.
 | [DaVinci Resolve](https://www.blackmagicdesign.com/ca/products/davinciresolve/) | Blackmagic's all-in-one post-production suite for editing, color grading, VFX, and audio. The free tier is a full professional editor (no watermark), with Resolve Studio as a one-time upgrade for AI tools and 8K+ workflows. | Freemium | No | No |
 | [HandBrake](https://handbrake.fr/) | The veteran open-source video transcoder for converting almost any video format into modern MP4/MKV/WebM files. Still the go-to free tool for ripping and re-encoding video with full control over quality and file size. | GPL-2.0 / Open source | Yes | Yes |
 | [IINA](https://iina.io) | The modern open-source video player for macOS, built on mpv with a polished native Swift interface. Notable for its deep macOS integration: Picture-in-Picture, Force Touch, Touch Bar support, and a standalone music mode. | GPL-3.0 / Open source | Yes | Yes |
+| [Lo-Rain](https://lorain.app/) | Brings rain, snow, fireflies and interactive wallpapers to the Mac desktop. | Paid (one-time) | No | Yes |
 | [OBS Studio](https://obsproject.com) | The industry-standard free and open-source app for screen recording and live streaming. Its scene composition, multi-track audio routing, and plugin ecosystem make it the default capture tool for tutorials and creators. | GPL-2.0 / Open source | Yes | No |
 | [Shottr](https://shottr.cc/) | A tiny, blazing-fast screenshot utility built for designers and pixel-perfectionists. Its scrolling captures, OCR, annotation, and pixel ruler beat the built-in macOS tool at a fraction of competitors' prices. | Freemium | No | Yes |
 | [Sketch](https://www.sketch.com/pricing/) | The Mac-native UI/UX design platform that defined the modern interface design workflow, with symbols, prototyping, and developer handoff. Available as a per-editor subscription or a $120 Mac-only one-time license. | Subscription | No | Yes |
