@@ -799,5 +799,38 @@
     "native": true,
     "verified": true,
     "verified_on": "2026-10-06"
+  },
+  {
+    "name": "NotchNook Pro",
+    "description": "Adds media controls, a file tray, notes, timers and coding-agent status to the top of the Mac screen.",
+    "category": "utilities-menu-bar",
+    "homepage": "https://getnotchnook.com/",
+    "license": "Commercial",
+    "pricing": "Paid (one-time)",
+    "native": true,
+    "verified": true,
+    "verified_on": "2026-12-08"
+  },
+  {
+    "name": "Magic Dock",
+    "description": "Replaces the macOS Dock with customizable themes, widgets and desktop pets.",
+    "category": "utilities-menu-bar",
+    "homepage": "https://magicdock.app/",
+    "license": "Commercial",
+    "pricing": "Paid (one-time)",
+    "native": true,
+    "verified": true,
+    "verified_on": "2026-12-08"
+  },
+  {
+    "name": "Lo-Rain",
+    "description": "Brings rain, snow, fireflies and interactive wallpapers to the Mac desktop.",
+    "category": "media-design",
+    "homepage": "https://lorain.app/",
+    "license": "Commercial",
+    "pricing": "Paid (one-time)",
+    "native": true,
+    "verified": true,
+    "verified_on": "2026-12-08"
   }
 ]
