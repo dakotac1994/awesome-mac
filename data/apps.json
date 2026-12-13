@@ -799,5 +799,16 @@
     "native": true,
     "verified": true,
     "verified_on": "2026-10-06"
+  },
+  {
+    "name": "Dogoyoko",
+    "description": "Little animated desktop pet dog for the Mac Dock that types along as you work and reacts to AI coding agents such as Claude Code, Codex, Cursor, and Gemini CLI, barking \"Woof! Done!\" when an agent finishes and showing \"Needs input\" when it is waiting.",
+    "category": "utilities-menu-bar",
+    "homepage": "https://dogoyoko.com",
+    "license": "Commercial",
+    "pricing": "Paid (one-time)",
+    "native": true,
+    "verified": true,
+    "verified_on": "2026-12-13"
   }
 ]
