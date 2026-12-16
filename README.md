@@ -2,9 +2,11 @@
 
 > A curated, verified directory of the **best macOS apps and tools** — open-source, free, and paid, every entry tagged with its license and pricing model.
 
-Every entry was checked against its official site, docs, or repo on **2026-10-06**. Entries that could not be verified on an official source carry an honest `verified: false` flag in the machine-readable catalog ([`data/apps.json`](data/apps.json)) instead of a guessed description; license terms are quoted from official repos/pages, never inferred.
+Every entry was checked against its official site, docs, or repo between **2026-10-06** and **2026-10-27** (each entry's `verified_on` date is in the catalog). Entries that could not be verified on an official source carry an honest `verified: false` flag in the machine-readable catalog ([`data/apps.json`](data/apps.json)) instead of a guessed description; license terms are quoted from official repos/pages, never inferred.
 
-**71 apps** across **11 categories** · 71 verified · 24 open-source.
+**72 apps** across **11 categories** · 72 verified · 25 open-source.
+
+> Only want open-source apps? See the sister list [Awesome OSS macOS](https://github.com/Awesome-llms-labs/awesome-oss-macos): 135 open-source Mac apps, every license verified.
 
 ## Contents
 
@@ -72,9 +74,10 @@ Snapping, tiling, and workspace tools for people who are done dragging windows a
 |---|---|---|---|---|
 | [AeroSpace](https://github.com/nikitabobko/AeroSpace) | i3-inspired tiling window manager for macOS with automatic tiling and workspaces. Sources are MIT-licensed. | MIT / Open source | Yes | No |
 | [Amethyst](https://ianyh.com/amethyst) | Free, open-source automatic tiling window manager for macOS inspired by XMonad. Tiles windows into layouts automatically without manual dragging. | MIT / Open source | Yes | Yes |
+| [LayoutKeeper](https://github.com/tumingke0/LayoutKeeper) | Free, open-source native menu-bar app that restores windows to their original monitor, Space, and position when reconnecting external displays, with per-port display arrangement switching and Keep Awake. | GPL-3.0 / Open source | Yes | Yes |
 | [Magnet](https://apps.apple.com/us/app/id441258766?platform=mac) | Simple window snapping app for macOS sold on the Mac App Store by CrowdCafe. Drag windows to screen edges or use shortcuts to snap them into place. | Paid (one-time) | No | Yes |
 | [Moom](https://manytricks.com/moom/) | Window manager from Many Tricks that resizes and moves windows via hover menus, shortcuts, and custom layouts. One-time purchase. | Paid (one-time) | No | Yes |
-| [Rectangle](https://rectangleapp.com) | Open-source window management app that snaps and resizes windows with keyboard shortcuts or drag. Free core with an optional paid Pro tier. | MIT / Freemium | Yes | Yes |
+| [Rectangle](https://rectangleapp.com) | Open-source window management app that snaps and resizes windows with keyboard shortcuts or drag. Free core with an optional paid Pro tier. | MIT / Open source | Yes | Yes |
 | [yabai](https://github.com/koekeishiya/yabai) | Open-source tiling window manager for macOS configured via shell scripting, popular with keyboard-driven power users. MIT-licensed and highly scriptable. | MIT / Open source | Yes | No |
 
 ## Media & design
@@ -98,7 +101,7 @@ Password managers, firewalls, malware scanners, and privacy monitors you can tru
 | Name | What it does | License / pricing | Open source? | Native? |
 |---|---|---|---|---|
 | [1Password](https://1password.com) | The premium password manager known for its polished UX, Secret Key encryption model, and family/team vault sharing. Subscription-only, with Watchtower breach alerts and a full developer CLI. | Subscription | No | No |
-| [Bitwarden](https://bitwarden.com/go/open-source-password-manager/) | The trusted open-source password manager with unlimited passwords and devices on its free tier. Notable for full transparency — clients and server are auditable — plus optional self-hosting. | GPL-3.0 / Freemium | Yes | No |
+| [Bitwarden](https://bitwarden.com/go/open-source-password-manager/) | The trusted open-source password manager with unlimited passwords and devices on its free tier. Notable for full transparency — clients and server are auditable — plus optional self-hosting. | GPL-3.0 / Open source | Yes | No |
 | [KeePassXC](https://keepassxc.org) | A fully offline, open-source password manager storing credentials in an encrypted local .kdbx file — no cloud, no ads, no subscriptions. The privacy-first choice for users who want total control of their vault. | GPL-3.0 / Open source | Yes | No |
 | [KnockKnock](https://objective-see.org/products/knockknock.html) | Objective-See's free persistence scanner — like AutoRuns for macOS — that enumerates everything installed to survive reboots and flags known malware via VirusTotal. Essential for Mac malware triage. | GPL-3.0 / Open source | Yes | Yes |
 | [Little Snitch](https://www.obdev.at/littlesnitch) | The classic Mac firewall that reveals and controls every outbound network connection per app, with DNS encryption and blocklists. The definitive tool for catching apps that phone home. | Paid (one-time) | No | Yes |
