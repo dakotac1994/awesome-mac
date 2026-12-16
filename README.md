@@ -2,9 +2,9 @@
 
 > A curated, verified directory of the **best macOS apps and tools** — open-source, free, and paid, every entry tagged with its license and pricing model.
 
-Every entry was checked against its official site, docs, or repo between **2026-10-06** and **2026-10-27** (each entry's `verified_on` date is in the catalog). Entries that could not be verified on an official source carry an honest `verified: false` flag in the machine-readable catalog ([`data/apps.json`](data/apps.json)) instead of a guessed description; license terms are quoted from official repos/pages, never inferred.
+Every entry was checked against its official site, docs, or repo between **2026-10-06** and **2026-12-16** (each entry's `verified_on` date is in the catalog). Entries that could not be verified on an official source carry an honest `verified: false` flag in the machine-readable catalog ([`data/apps.json`](data/apps.json)) instead of a guessed description; license terms are quoted from official repos/pages, never inferred.
 
-**72 apps** across **11 categories** · 72 verified · 25 open-source.
+**73 apps** across **11 categories** · 73 verified · 26 open-source.
 
 > Only want open-source apps? See the sister list [Awesome OSS macOS](https://github.com/Awesome-llms-labs/awesome-oss-macos): 135 open-source Mac apps, every license verified.
 
@@ -117,6 +117,7 @@ AI chat clients, local-model tools, and AI writing/transcription assistants with
 | [BoltAI](https://boltai.com) | A truly native (SwiftUI/AppKit) multi-model AI workspace for Mac with chat, agents, document Q&A, and MCP tools. Bring-your-own-key across 300+ models, perpetual one-time license from $79. | Paid (one-time) | No | Yes |
 | [Enchanted](https://github.com/augustdev/enchanted-ios-llm) | An elegant, fully native SwiftUI chat app for talking to privately hosted models via your own Ollama server. Gives you a ChatGPT-style UI over your own hardware, with conversations stored on-device. | Apache-2.0 / Open source | Yes | Yes |
 | [Jan](https://jan.ai) | The open-source, fully offline ChatGPT alternative that runs local models via llama.cpp in a polished desktop UI. Notable for its OpenAI-compatible local API, MCP support, and optional cloud bridges. | Apache-2.0 / Open source | Yes | No |
+| [Knovum](https://madebyzan.github.io/knovum/) | Local-first knowledge workspace that turns notes, PDFs, recordings and video into a searchable library on your Mac, with transcription and OCR running on-device. Answers cite the exact page, paragraph or timestamp and use a model you configure, including a local Ollama endpoint. | MIT / Open source | Yes | No |
 | [LM Studio](https://lmstudio.ai) | The most approachable way to discover, download, and chat with local LLMs on your Mac — no terminal required. Free for personal and commercial use, with a Hugging Face model catalog and OpenAI-compatible local server. | Free | No | No |
 | [MacWhisper](https://macwhisper.com/) | A local-first transcription powerhouse by indie dev Jordi Bruin, running Whisper and Parakeet models on-device for files, meetings, and system-wide dictation. Free tier is generous; Pro is a one-time purchase with lifetime updates. | Freemium | No | Yes |
 | [Polisher](https://github.com/dakotac1994/polisher) | Aaron Cross's free, local-first macOS writing assistant: system-wide proofreading, rewriting, inline suggestions, and autocomplete powered by an embedded local model. Fully private — no cloud, no subscriptions. | MIT / Open source | Yes | Yes |

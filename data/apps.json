@@ -815,5 +815,17 @@
     "native": true,
     "verified": true,
     "verified_on": "2026-10-27"
+  },
+  {
+    "name": "Knovum",
+    "description": "Local-first knowledge workspace that turns notes, PDFs, recordings and video into a searchable library on your Mac, with transcription and OCR running on-device. Answers cite the exact page, paragraph or timestamp and use a model you configure, including a local Ollama endpoint.",
+    "category": "ai-powered",
+    "homepage": "https://madebyzan.github.io/knovum/",
+    "repo": "https://github.com/madebyzan/knovum",
+    "license": "MIT",
+    "pricing": "Open source",
+    "native": false,
+    "verified": true,
+    "verified_on": "2026-12-16"
   }
 ]
