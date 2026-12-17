@@ -6,6 +6,8 @@ Every entry was checked against its official site, docs, or repo between **2026-
 
 **73 apps** across **11 categories** · 73 verified · 25 open-source.
 
+> Only want open-source apps? See the sister list [Awesome OSS macOS](https://github.com/Awesome-llms-labs/awesome-oss-macos): 135 open-source Mac apps, every license verified.
+
 ## Contents
 
 - [Productivity](#productivity)
@@ -77,7 +79,7 @@ Snapping, tiling, and workspace tools for people who are done dragging windows a
 | [Magnet](https://apps.apple.com/us/app/id441258766?platform=mac) | Simple window snapping app for macOS sold on the Mac App Store by CrowdCafe. Drag windows to screen edges or use shortcuts to snap them into place. | Paid (one-time) | No | Yes |
 | [Moom](https://manytricks.com/moom/) | Window manager from Many Tricks that resizes and moves windows via hover menus, shortcuts, and custom layouts. One-time purchase. | Paid (one-time) | No | Yes |
 | [Rectangle](https://rectangleapp.com) | Open-source window management app that snaps and resizes windows with keyboard shortcuts or drag. Free core with an optional paid Pro tier. | MIT / Open source | Yes | Yes |
-| [yabai](https://github.com/koekeishiya/yabai) | Open-source tiling window manager for macOS configured via shell scripting, popular with keyboard-driven power users. MIT-licensed and highly scriptable. | MIT / Open source | Yes | No |
+| [yabai](https://github.com/asmvik/yabai) | Open-source tiling window manager for macOS configured via shell scripting, popular with keyboard-driven power users. MIT-licensed and highly scriptable. | MIT / Open source | Yes | No |
 
 ## Media & design
 
@@ -114,7 +116,7 @@ AI chat clients, local-model tools, and AI writing/transcription assistants with
 | Name | What it does | License / pricing | Open source? | Native? |
 |---|---|---|---|---|
 | [BoltAI](https://boltai.com) | A truly native (SwiftUI/AppKit) multi-model AI workspace for Mac with chat, agents, document Q&A, and MCP tools. Bring-your-own-key across 300+ models, perpetual one-time license from $79. | Paid (one-time) | No | Yes |
-| [Enchanted](https://github.com/augustdev/enchanted-ios-llm) | An elegant, fully native SwiftUI chat app for talking to privately hosted models via your own Ollama server. Gives you a ChatGPT-style UI over your own hardware, with conversations stored on-device. | Apache-2.0 / Open source | Yes | Yes |
+| [Enchanted](https://github.com/gluonfield/enchanted) | An elegant, fully native SwiftUI chat app for talking to privately hosted models via your own Ollama server. Gives you a ChatGPT-style UI over your own hardware, with conversations stored on-device. | Apache-2.0 / Open source | Yes | Yes |
 | [Jan](https://jan.ai) | The open-source, fully offline ChatGPT alternative that runs local models via llama.cpp in a polished desktop UI. Notable for its OpenAI-compatible local API, MCP support, and optional cloud bridges. | Apache-2.0 / Open source | Yes | No |
 | [LM Studio](https://lmstudio.ai) | The most approachable way to discover, download, and chat with local LLMs on your Mac — no terminal required. Free for personal and commercial use, with a Hugging Face model catalog and OpenAI-compatible local server. | Free | No | No |
 | [MacWhisper](https://macwhisper.com/) | A local-first transcription powerhouse by indie dev Jordi Bruin, running Whisper and Parakeet models on-device for files, meetings, and system-wide dictation. Free tier is generous; Pro is a one-time purchase with lifetime updates. | Freemium | No | Yes |
@@ -132,7 +134,7 @@ Alternative file managers, FTP/cloud clients, and file search utilities.
 | [ForkLift](https://binarynights.com) | Dual-pane file manager with FTP/SFTP/WebDAV and cloud-service connections plus folder sync and batch rename; one-time license. | Paid (one-time) | No | Yes |
 | [HoudahSpot](https://www.houdah.com) | Advanced file-search utility layering powerful multi-criteria filters, saved templates, and Quick Look on top of Spotlight; one-time license. | Paid (one-time) | No | Yes |
 | [Mountain Duck](https://mountainduck.io) | Mounts servers and cloud storage as local Finder volumes with smart sync and offline caching; one-time license from the Cyberduck team. | Paid (one-time) | No | Yes |
-| [Path Finder](https://cocoatech.com) | Long-running Finder replacement with dual-pane browsing, batch rename, folder sync, and a terminal drawer; subscription-first with a one-time license option. | Subscription | No | Yes |
+| [Path Finder](https://cocoatech.io/) | Long-running Finder replacement with dual-pane browsing, batch rename, folder sync, and a terminal drawer; subscription-first with a one-time license option. | Subscription | No | Yes |
 | [Transmit](https://panic.com/transmit/) | Panic's fast and beloved file-transfer client for FTP/SFTP/S3 with Panic Sync for server credentials; one-time purchase. | Paid (one-time) | No | Yes |
 
 ## Terminal & shell enhancements
@@ -180,6 +182,7 @@ Notes apps, markdown editors, and writing environments.
 - [Choosing guide](docs/choosing-guide.md) — how to pick apps without installing everything.
 - [Categories](docs/categories.md) — scope notes for each category and how this list differs from OSS-only lists.
 - [Excluded & retired](docs/excluded-and-retired.md) — apps we checked and rejected, with reasons.
+- [Changelog](CHANGELOG.md) — what changed in each release.
 
 ## Contributing
 

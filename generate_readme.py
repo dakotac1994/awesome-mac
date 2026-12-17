@@ -57,6 +57,7 @@ def main():
         checked = f"between **{dates[0]}** and **{dates[-1]}** (each entry's `verified_on` date is in the catalog)"
     lines.append(f"Every entry was checked against its official site, docs, or repo {checked}. Entries that could not be verified on an official source carry an honest `verified: false` flag in the machine-readable catalog ([`data/apps.json`](data/apps.json)) instead of a guessed description; license terms are quoted from official repos/pages, never inferred.\n")
     lines.append(f"**{total} apps** across **{len(CATEGORIES)} categories** · {verified} verified · {oss} open-source.\n")
+    lines.append("> Only want open-source apps? See the sister list [Awesome OSS macOS](https://github.com/Awesome-llms-labs/awesome-oss-macos): 135 open-source Mac apps, every license verified.\n")
     lines.append("## Contents\n")
     for slug, title, _ in CATEGORIES:
         lines.append(f"- [{title}](#{anchor(title)})")
@@ -80,7 +81,8 @@ def main():
     lines.append("## Guides\n")
     lines.append("- [Choosing guide](docs/choosing-guide.md) — how to pick apps without installing everything.")
     lines.append("- [Categories](docs/categories.md) — scope notes for each category and how this list differs from OSS-only lists.")
-    lines.append("- [Excluded & retired](docs/excluded-and-retired.md) — apps we checked and rejected, with reasons.\n")
+    lines.append("- [Excluded & retired](docs/excluded-and-retired.md) — apps we checked and rejected, with reasons.")
+    lines.append("- [Changelog](CHANGELOG.md) — what changed in each release.\n")
     lines.append("## Contributing\n")
     lines.append("See [CONTRIBUTING.md](CONTRIBUTING.md). Add entries to `data/apps.json`, then regenerate this README with `python3 generate_readme.py`.\n")
     lines.append("## License\n")
