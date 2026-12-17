@@ -2,9 +2,9 @@
 
 > A curated, verified directory of the **best macOS apps and tools** — open-source, free, and paid, every entry tagged with its license and pricing model.
 
-Every entry was checked against its official site, docs, or repo between **2026-10-06** and **2026-10-27** (each entry's `verified_on` date is in the catalog). Entries that could not be verified on an official source carry an honest `verified: false` flag in the machine-readable catalog ([`data/apps.json`](data/apps.json)) instead of a guessed description; license terms are quoted from official repos/pages, never inferred.
+Every entry was checked against its official site, docs, or repo between **2026-10-06** and **2026-12-13** (each entry's `verified_on` date is in the catalog). Entries that could not be verified on an official source carry an honest `verified: false` flag in the machine-readable catalog ([`data/apps.json`](data/apps.json)) instead of a guessed description; license terms are quoted from official repos/pages, never inferred.
 
-**72 apps** across **11 categories** · 72 verified · 25 open-source.
+**73 apps** across **11 categories** · 73 verified · 25 open-source.
 
 > Only want open-source apps? See the sister list [Awesome OSS macOS](https://github.com/Awesome-llms-labs/awesome-oss-macos): 135 open-source Mac apps, every license verified.
 
@@ -62,6 +62,7 @@ Menu-bar organizers, clipboard managers, automation, and screenshot tools that m
 |---|---|---|---|---|
 | [Bartender](https://www.macbartender.com) | Menu bar organizer that hides, rearranges, and shows menu bar icons on demand. One-time purchase around $16, with a 4-week trial. | Paid (one-time) | No | Yes |
 | [CleanShot X](https://cleanshot.com) | Native screenshot and screen-recording utility for macOS with annotations, scrolling capture, and cloud sharing. One-time purchase. | Paid (one-time) | No | Yes |
+| [Dogoyoko](https://dogoyoko.com) | Animated desktop pet dog for the Mac Dock that reacts to your typing and AI coding agents. | Paid (one-time) | No | Yes |
 | [Ice](https://github.com/jordanbaird/Ice) | Free, open-source menu bar manager for macOS (GPL-3.0) that hides and organizes menu bar icons. Adds a second 'Ice Bar' for notched MacBooks. | GPL-3.0 / Open source | Yes | Yes |
 | [Keyboard Maestro](https://www.keyboardmaestro.com) | Powerful macro and automation tool for macOS that can control nearly any app via hotkeys, triggers, and scripts. One-time purchase. | Paid (one-time) | No | Yes |
 | [Maccy](https://maccy.app) | Lightweight, open-source clipboard manager for macOS written natively in Swift. Keeps a searchable history of everything you copy. | MIT / Open source | Yes | Yes |
