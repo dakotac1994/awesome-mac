@@ -2,9 +2,9 @@
 
 > A curated, verified directory of the **best macOS apps and tools** — open-source, free, and paid, every entry tagged with its license and pricing model.
 
-Every entry was checked against its official site, docs, or repo between **2026-10-06** and **2026-10-27** (each entry's `verified_on` date is in the catalog). Entries that could not be verified on an official source carry an honest `verified: false` flag in the machine-readable catalog ([`data/apps.json`](data/apps.json)) instead of a guessed description; license terms are quoted from official repos/pages, never inferred.
+Every entry was checked against its official site, docs, or repo between **2026-10-06** and **2026-12-18** (each entry's `verified_on` date is in the catalog). Entries that could not be verified on an official source carry an honest `verified: false` flag in the machine-readable catalog ([`data/apps.json`](data/apps.json)) instead of a guessed description; license terms are quoted from official repos/pages, never inferred.
 
-**72 apps** across **11 categories** · 72 verified · 25 open-source.
+**73 apps** across **11 categories** · 73 verified · 25 open-source.
 
 > Only want open-source apps? See the sister list [Awesome OSS macOS](https://github.com/Awesome-llms-labs/awesome-oss-macos): 135 open-source Mac apps, every license verified.
 
@@ -156,6 +156,7 @@ Menu-bar system monitors, disk cleaners, and battery/fan tools.
 | Name | What it does | License / pricing | Open source? | Native? |
 |---|---|---|---|---|
 | [CleanMyMac](https://cleanmymac.com) | All-in-one Mac cleaner and optimizer with junk removal, Space Lens, and malware scanning; subscription-first with a one-time purchase option. | Subscription | No | Yes |
+| [Clearpane](https://getclearpane.app) | Explains every running process and answers "Safe to quit?" for each one. Also shows what slowed the Mac down, with history and a menu bar status icon. | Freemium | No | Yes |
 | [coconutBattery](https://coconut-flavour.com) | Detailed battery health, cycle count, and capacity statistics for Macs and connected iDevices; free with a paid Plus edition for advanced data. | Freemium | No | Yes |
 | [DaisyDisk](https://daisydiskapp.com) | Gorgeous sunburst disk-space visualizer that finds storage hogs at a glance and deletes them with drag-and-drop; one-time license. | Paid (one-time) | No | Yes |
 | [iStat Menus](https://bjango.com) | Menu-bar system monitor for CPU, GPU, memory, network, sensors, fan speeds, and battery with customizable readouts; one-time purchase. | Paid (one-time) | No | Yes |
