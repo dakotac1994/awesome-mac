@@ -299,6 +299,17 @@
     "verified_on": "2026-10-06"
   },
   {
+    "name": "Clearpane",
+    "description": "Explains every running process and answers \"Safe to quit?\" for each one. Also shows what slowed the Mac down, with history and a menu bar status icon.",
+    "category": "system-performance",
+    "homepage": "https://getclearpane.app",
+    "license": "Commercial",
+    "pricing": "Freemium",
+    "native": true,
+    "verified": true,
+    "verified_on": "2026-12-18"
+  },
+  {
     "name": "IINA",
     "description": "The modern open-source video player for macOS, built on mpv with a polished native Swift interface. Notable for its deep macOS integration: Picture-in-Picture, Force Touch, Touch Bar support, and a standalone music mode.",
     "category": "media-design",
