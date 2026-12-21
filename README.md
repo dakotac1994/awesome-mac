@@ -120,6 +120,7 @@ AI chat clients, local-model tools, and AI writing/transcription assistants with
 | [LM Studio](https://lmstudio.ai) | The most approachable way to discover, download, and chat with local LLMs on your Mac — no terminal required. Free for personal and commercial use, with a Hugging Face model catalog and OpenAI-compatible local server. | Free | No | No |
 | [MacWhisper](https://macwhisper.com/) | A local-first transcription powerhouse by indie dev Jordi Bruin, running Whisper and Parakeet models on-device for files, meetings, and system-wide dictation. Free tier is generous; Pro is a one-time purchase with lifetime updates. | Freemium | No | Yes |
 | [Polisher](https://github.com/dakotac1994/polisher) | Aaron Cross's free, local-first macOS writing assistant: system-wide proofreading, rewriting, inline suggestions, and autocomplete powered by an embedded local model. Fully private — no cloud, no subscriptions. | MIT / Open source | Yes | Yes |
+| [ReMynd](https://remyndai.com) | macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support. | Freemium | No | Yes |
 | [Superwhisper](https://superwhisper.com/) | System-wide AI voice dictation for Mac that types into any app, with context-aware modes and on-device models for offline privacy. Free tier never expires; Pro adds cloud models, file transcription, and meeting recording. | Freemium | No | Yes |
 
 ## File management
