@@ -817,6 +817,18 @@
     "verified_on": "2026-10-27"
   },
   {
+    "name": "Glim",
+    "description": "Free, open-source macOS file viewer for Markdown, PDFs, images, JSON, CSV and source code in one workspace.",
+    "category": "file-management",
+    "homepage": "https://glimapp.github.io/",
+    "repo": "https://github.com/glimapp/glim",
+    "license": "MIT",
+    "pricing": "Open source",
+    "native": true,
+    "verified": true,
+    "verified_on": "2026-12-16"
+  },
+  {
     "name": "Dogoyoko",
     "description": "Animated desktop pet dog for the Mac Dock that reacts to your typing and AI coding agents.",
     "category": "utilities-menu-bar",
