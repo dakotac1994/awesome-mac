@@ -2,9 +2,9 @@
 
 > A curated, verified directory of the **best macOS apps and tools** — open-source, free, and paid, every entry tagged with its license and pricing model.
 
-Every entry was checked against its official site, docs, or repo between **2026-10-06** and **2026-12-16** (each entry's `verified_on` date is in the catalog). Entries that could not be verified on an official source carry an honest `verified: false` flag in the machine-readable catalog ([`data/apps.json`](data/apps.json)) instead of a guessed description; license terms are quoted from official repos/pages, never inferred.
+Every entry was checked against its official site, docs, or repo between **2026-10-06** and **2026-12-22** (each entry's `verified_on` date is in the catalog). Entries that could not be verified on an official source carry an honest `verified: false` flag in the machine-readable catalog ([`data/apps.json`](data/apps.json)) instead of a guessed description; license terms are quoted from official repos/pages, never inferred.
 
-**73 apps** across **11 categories** · 73 verified · 26 open-source.
+**74 apps** across **11 categories** · 74 verified · 26 open-source.
 
 > Only want open-source apps? See the sister list [Awesome OSS macOS](https://github.com/Awesome-llms-labs/awesome-oss-macos): 135 open-source Mac apps, every license verified.
 
@@ -64,6 +64,7 @@ Menu-bar organizers, clipboard managers, automation, and screenshot tools that m
 | [CleanShot X](https://cleanshot.com) | Native screenshot and screen-recording utility for macOS with annotations, scrolling capture, and cloud sharing. One-time purchase. | Paid (one-time) | No | Yes |
 | [Ice](https://github.com/jordanbaird/Ice) | Free, open-source menu bar manager for macOS (GPL-3.0) that hides and organizes menu bar icons. Adds a second 'Ice Bar' for notched MacBooks. | GPL-3.0 / Open source | Yes | Yes |
 | [Keyboard Maestro](https://www.keyboardmaestro.com) | Powerful macro and automation tool for macOS that can control nearly any app via hotkeys, triggers, and scripts. One-time purchase. | Paid (one-time) | No | Yes |
+| [MacAwake](https://macawake.cc) | Native macOS menu bar app for Apple silicon that keeps the Mac awake while the display sleeps and, with Pro, while the lid is closed, so local coding agents such as Claude Code or Codex keep running instead of stalling. It can also hold the Wi-Fi switch until an agent task is idle. | Freemium | No | Yes |
 | [Maccy](https://maccy.app) | Lightweight, open-source clipboard manager for macOS written natively in Swift. Keeps a searchable history of everything you copy. | MIT / Open source | Yes | Yes |
 
 ## Window management
