@@ -540,6 +540,17 @@
     "verified_on": "2026-10-06"
   },
   {
+    "name": "Take Dictation",
+    "description": "On-device English voice dictation that inserts text at the cursor in Mac apps. It requires Apple silicon and macOS 26 or later.",
+    "category": "ai-powered",
+    "homepage": "https://takedictation.com/",
+    "license": "Commercial",
+    "pricing": "Paid (one-time)",
+    "native": true,
+    "verified": true,
+    "verified_on": "2026-12-23"
+  },
+  {
     "name": "Nova",
     "description": "Panic's native Mac code editor with a built-in terminal, Git client, and remote publishing. Designed with a Mac-like feel for web and general development.",
     "category": "developer-tools",
