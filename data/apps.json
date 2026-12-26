@@ -379,6 +379,17 @@
     "verified_on": "2026-10-06"
   },
   {
+    "name": "StreamBridge for Plex",
+    "description": "Runs next to Plex Media Server on a Mac and turns Stremio catalogs, the Plex Watchlist and the Stremio library into Plex collections, streamed from the user's own debrid account.",
+    "category": "media-design",
+    "homepage": "https://streambridgeforplex.com/",
+    "license": "Commercial",
+    "pricing": "Freemium",
+    "native": true,
+    "verified": true,
+    "verified_on": "2026-12-26"
+  },
+  {
     "name": "Bitwarden",
     "description": "The trusted open-source password manager with unlimited passwords and devices on its free tier. Notable for full transparency — clients and server are auditable — plus optional self-hosting.",
     "category": "security-privacy",
