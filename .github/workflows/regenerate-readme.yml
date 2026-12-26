@@ -1,0 +1,91 @@
+name: regenerate-readme
+
+# After a PR merges, rebuild README.md (tables + totals) from data/apps.json
+# so contributors only ever edit the data file.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/apps.json"
+      - "generate_readme.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+concurrency:
+  group: regenerate-readme
+  cancel-in-progress: false
+
+env:
+  BOT_BRANCH: bot/regenerate-readme
+  DATA_FILE: data/apps.json
+  GENERATE: python3 generate_readme.py
+  CI_WORKFLOW: ci.yml
+  REQUIRED_CHECK: Validate data files
+
+jobs:
+  regenerate:
+    name: Regenerate README from data
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Regenerate README.md
+        run: ${{ env.GENERATE }}
+      - name: Commit to main, or open/update a PR if main is protected
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- README.md; then
+            echo "README.md already matches $DATA_FILE; nothing to do."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Regenerate README from $DATA_FILE" -- README.md
+          if git push origin HEAD:main 2>push.err; then
+            echo "Pushed regenerated README.md to main."
+            exit 0
+          fi
+          cat push.err
+          echo "::notice::Direct push to main is blocked by the branch ruleset; using a PR instead."
+          git push --force origin "HEAD:refs/heads/$BOT_BRANCH"
+          SHA=$(git rev-parse HEAD)
+          PR=$(gh pr list --head "$BOT_BRANCH" --base main --state open --json number -q '.[0].number')
+          if [ -z "$PR" ]; then
+            gh pr create --head "$BOT_BRANCH" --base main \
+              --title "Regenerate README from $DATA_FILE" \
+              --body "Automated: README.md regenerated from \`$DATA_FILE\` after merges to main. Opened by the regenerate-readme workflow; it merges itself once the required check passes."
+            PR=$(gh pr list --head "$BOT_BRANCH" --base main --state open --json number -q '.[0].number')
+          fi
+          echo "Regeneration PR: #$PR (head $SHA)"
+          # Pushes made with GITHUB_TOKEN don't start pull_request workflows, so run CI on the branch explicitly.
+          gh workflow run "$CI_WORKFLOW" --ref "$BOT_BRANCH"
+          for i in $(seq 1 60); do
+            sleep 10
+            RES=$(gh api "repos/$GITHUB_REPOSITORY/commits/$SHA/check-runs" \
+              -q "[.check_runs[] | select(.name==\"$REQUIRED_CHECK\")][0] | \"\(.status) \(.conclusion)\"" || true)
+            echo "check: $RES"
+            case "$RES" in
+              "completed success") break ;;
+              completed*) echo "::error::$REQUIRED_CHECK did not pass on the regeneration PR"; exit 1 ;;
+            esac
+          done
+          if [ "$RES" != "completed success" ]; then
+            echo "::warning::Timed out waiting for $REQUIRED_CHECK; PR #$PR left open for a maintainer."
+            exit 0
+          fi
+          if gh pr merge "$PR" --squash --match-head-commit "$SHA" --delete-branch; then
+            echo "Merged regeneration PR #$PR."
+          else
+            echo "::warning::Could not merge PR #$PR automatically; left open for a maintainer."
+          fi

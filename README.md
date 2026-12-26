@@ -2,9 +2,11 @@
 
 > A curated, verified directory of the **best macOS apps and tools** — open-source, free, and paid, every entry tagged with its license and pricing model.
 
-Every entry was checked against its official site, docs, or repo on **2026-10-06**. Entries that could not be verified on an official source carry an honest `verified: false` flag in the machine-readable catalog ([`data/apps.json`](data/apps.json)) instead of a guessed description; license terms are quoted from official repos/pages, never inferred.
+Every entry was checked against its official site, docs, or repo between **2026-10-06** and **2026-12-16** (each entry's `verified_on` date is in the catalog). Entries that could not be verified on an official source carry an honest `verified: false` flag in the machine-readable catalog ([`data/apps.json`](data/apps.json)) instead of a guessed description; license terms are quoted from official repos/pages, never inferred.
 
-**72 apps** across **11 categories** · 72 verified · 24 open-source.
+**73 apps** across **11 categories** · 73 verified · 26 open-source.
+
+> Only want open-source apps? See the sister list [Awesome OSS macOS](https://github.com/Awesome-llms-labs/awesome-oss-macos): 135 open-source Mac apps, every license verified.
 
 ## Contents
 
@@ -60,7 +62,6 @@ Menu-bar organizers, clipboard managers, automation, and screenshot tools that m
 |---|---|---|---|---|
 | [Bartender](https://www.macbartender.com) | Menu bar organizer that hides, rearranges, and shows menu bar icons on demand. One-time purchase around $16, with a 4-week trial. | Paid (one-time) | No | Yes |
 | [CleanShot X](https://cleanshot.com) | Native screenshot and screen-recording utility for macOS with annotations, scrolling capture, and cloud sharing. One-time purchase. | Paid (one-time) | No | Yes |
-| [Headphone Control](https://kulaklikkontrol.github.io/) | Free native menu bar app (currently a public TestFlight beta) for switching noise cancelling/ambient sound, adjusting EQ and checking battery on Sony WH/WF-1000X Bluetooth headphones without the phone app. | Free | No | Yes |
 | [Ice](https://github.com/jordanbaird/Ice) | Free, open-source menu bar manager for macOS (GPL-3.0) that hides and organizes menu bar icons. Adds a second 'Ice Bar' for notched MacBooks. | GPL-3.0 / Open source | Yes | Yes |
 | [Keyboard Maestro](https://www.keyboardmaestro.com) | Powerful macro and automation tool for macOS that can control nearly any app via hotkeys, triggers, and scripts. One-time purchase. | Paid (one-time) | No | Yes |
 | [Maccy](https://maccy.app) | Lightweight, open-source clipboard manager for macOS written natively in Swift. Keeps a searchable history of everything you copy. | MIT / Open source | Yes | Yes |
@@ -73,10 +74,11 @@ Snapping, tiling, and workspace tools for people who are done dragging windows a
 |---|---|---|---|---|
 | [AeroSpace](https://github.com/nikitabobko/AeroSpace) | i3-inspired tiling window manager for macOS with automatic tiling and workspaces. Sources are MIT-licensed. | MIT / Open source | Yes | No |
 | [Amethyst](https://ianyh.com/amethyst) | Free, open-source automatic tiling window manager for macOS inspired by XMonad. Tiles windows into layouts automatically without manual dragging. | MIT / Open source | Yes | Yes |
+| [LayoutKeeper](https://github.com/tumingke0/LayoutKeeper) | Free, open-source native menu-bar app that restores windows to their original monitor, Space, and position when reconnecting external displays, with per-port display arrangement switching and Keep Awake. | GPL-3.0 / Open source | Yes | Yes |
 | [Magnet](https://apps.apple.com/us/app/id441258766?platform=mac) | Simple window snapping app for macOS sold on the Mac App Store by CrowdCafe. Drag windows to screen edges or use shortcuts to snap them into place. | Paid (one-time) | No | Yes |
 | [Moom](https://manytricks.com/moom/) | Window manager from Many Tricks that resizes and moves windows via hover menus, shortcuts, and custom layouts. One-time purchase. | Paid (one-time) | No | Yes |
-| [Rectangle](https://rectangleapp.com) | Open-source window management app that snaps and resizes windows with keyboard shortcuts or drag. Free core with an optional paid Pro tier. | MIT / Freemium | Yes | Yes |
-| [yabai](https://github.com/koekeishiya/yabai) | Open-source tiling window manager for macOS configured via shell scripting, popular with keyboard-driven power users. MIT-licensed and highly scriptable. | MIT / Open source | Yes | No |
+| [Rectangle](https://rectangleapp.com) | Open-source window management app that snaps and resizes windows with keyboard shortcuts or drag. Free core with an optional paid Pro tier. | MIT / Open source | Yes | Yes |
+| [yabai](https://github.com/asmvik/yabai) | Open-source tiling window manager for macOS configured via shell scripting, popular with keyboard-driven power users. MIT-licensed and highly scriptable. | MIT / Open source | Yes | No |
 
 ## Media & design
 
@@ -99,7 +101,7 @@ Password managers, firewalls, malware scanners, and privacy monitors you can tru
 | Name | What it does | License / pricing | Open source? | Native? |
 |---|---|---|---|---|
 | [1Password](https://1password.com) | The premium password manager known for its polished UX, Secret Key encryption model, and family/team vault sharing. Subscription-only, with Watchtower breach alerts and a full developer CLI. | Subscription | No | No |
-| [Bitwarden](https://bitwarden.com/go/open-source-password-manager/) | The trusted open-source password manager with unlimited passwords and devices on its free tier. Notable for full transparency — clients and server are auditable — plus optional self-hosting. | GPL-3.0 / Freemium | Yes | No |
+| [Bitwarden](https://bitwarden.com/go/open-source-password-manager/) | The trusted open-source password manager with unlimited passwords and devices on its free tier. Notable for full transparency — clients and server are auditable — plus optional self-hosting. | GPL-3.0 / Open source | Yes | No |
 | [KeePassXC](https://keepassxc.org) | A fully offline, open-source password manager storing credentials in an encrypted local .kdbx file — no cloud, no ads, no subscriptions. The privacy-first choice for users who want total control of their vault. | GPL-3.0 / Open source | Yes | No |
 | [KnockKnock](https://objective-see.org/products/knockknock.html) | Objective-See's free persistence scanner — like AutoRuns for macOS — that enumerates everything installed to survive reboots and flags known malware via VirusTotal. Essential for Mac malware triage. | GPL-3.0 / Open source | Yes | Yes |
 | [Little Snitch](https://www.obdev.at/littlesnitch) | The classic Mac firewall that reveals and controls every outbound network connection per app, with DNS encryption and blocklists. The definitive tool for catching apps that phone home. | Paid (one-time) | No | Yes |
@@ -113,7 +115,7 @@ AI chat clients, local-model tools, and AI writing/transcription assistants with
 | Name | What it does | License / pricing | Open source? | Native? |
 |---|---|---|---|---|
 | [BoltAI](https://boltai.com) | A truly native (SwiftUI/AppKit) multi-model AI workspace for Mac with chat, agents, document Q&A, and MCP tools. Bring-your-own-key across 300+ models, perpetual one-time license from $79. | Paid (one-time) | No | Yes |
-| [Enchanted](https://github.com/augustdev/enchanted-ios-llm) | An elegant, fully native SwiftUI chat app for talking to privately hosted models via your own Ollama server. Gives you a ChatGPT-style UI over your own hardware, with conversations stored on-device. | Apache-2.0 / Open source | Yes | Yes |
+| [Enchanted](https://github.com/gluonfield/enchanted) | An elegant, fully native SwiftUI chat app for talking to privately hosted models via your own Ollama server. Gives you a ChatGPT-style UI over your own hardware, with conversations stored on-device. | Apache-2.0 / Open source | Yes | Yes |
 | [Jan](https://jan.ai) | The open-source, fully offline ChatGPT alternative that runs local models via llama.cpp in a polished desktop UI. Notable for its OpenAI-compatible local API, MCP support, and optional cloud bridges. | Apache-2.0 / Open source | Yes | No |
 | [LM Studio](https://lmstudio.ai) | The most approachable way to discover, download, and chat with local LLMs on your Mac — no terminal required. Free for personal and commercial use, with a Hugging Face model catalog and OpenAI-compatible local server. | Free | No | No |
 | [MacWhisper](https://macwhisper.com/) | A local-first transcription powerhouse by indie dev Jordi Bruin, running Whisper and Parakeet models on-device for files, meetings, and system-wide dictation. Free tier is generous; Pro is a one-time purchase with lifetime updates. | Freemium | No | Yes |
@@ -129,9 +131,10 @@ Alternative file managers, FTP/cloud clients, and file search utilities.
 | [Commander One](https://mac.eltima.com) | Swift-built dual-pane file manager with a built-in FTP client, archive support, and a terminal emulator; free with a paid PRO Pack for advanced features. | Freemium | No | Yes |
 | [Cyberduck](https://cyberduck.io) | Free, open-source FTP/SFTP/WebDAV/S3 browser with Cryptomator client-side encryption support; donation-supported development. | GPL-3.0 / Open source | Yes | Yes |
 | [ForkLift](https://binarynights.com) | Dual-pane file manager with FTP/SFTP/WebDAV and cloud-service connections plus folder sync and batch rename; one-time license. | Paid (one-time) | No | Yes |
+| [Glim](https://glimapp.github.io/) | Free, open-source macOS file viewer for Markdown, PDFs, images, JSON, CSV and source code in one workspace. | MIT / Open source | Yes | Yes |
 | [HoudahSpot](https://www.houdah.com) | Advanced file-search utility layering powerful multi-criteria filters, saved templates, and Quick Look on top of Spotlight; one-time license. | Paid (one-time) | No | Yes |
 | [Mountain Duck](https://mountainduck.io) | Mounts servers and cloud storage as local Finder volumes with smart sync and offline caching; one-time license from the Cyberduck team. | Paid (one-time) | No | Yes |
-| [Path Finder](https://cocoatech.com) | Long-running Finder replacement with dual-pane browsing, batch rename, folder sync, and a terminal drawer; subscription-first with a one-time license option. | Subscription | No | Yes |
+| [Path Finder](https://cocoatech.io/) | Long-running Finder replacement with dual-pane browsing, batch rename, folder sync, and a terminal drawer; subscription-first with a one-time license option. | Subscription | No | Yes |
 | [Transmit](https://panic.com/transmit/) | Panic's fast and beloved file-transfer client for FTP/SFTP/S3 with Panic Sync for server credentials; one-time purchase. | Paid (one-time) | No | Yes |
 
 ## Terminal & shell enhancements
@@ -179,10 +182,11 @@ Notes apps, markdown editors, and writing environments.
 - [Choosing guide](docs/choosing-guide.md) — how to pick apps without installing everything.
 - [Categories](docs/categories.md) — scope notes for each category and how this list differs from OSS-only lists.
 - [Excluded & retired](docs/excluded-and-retired.md) — apps we checked and rejected, with reasons.
+- [Changelog](CHANGELOG.md) — what changed in each release.
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Add entries to `data/apps.json`, then regenerate this README with `python3 generate_readme.py`.
+See [CONTRIBUTING.md](CONTRIBUTING.md). Add entries to `data/apps.json` only; this README is regenerated automatically after each merge.
 
 ## License
 
