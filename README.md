@@ -4,7 +4,7 @@
 
 Every entry was checked against its official site, docs, or repo between **2026-10-06** and **2026-12-18** (each entry's `verified_on` date is in the catalog). Entries that could not be verified on an official source carry an honest `verified: false` flag in the machine-readable catalog ([`data/apps.json`](data/apps.json)) instead of a guessed description; license terms are quoted from official repos/pages, never inferred.
 
-**74 apps** across **11 categories** · 74 verified · 26 open-source.
+**75 apps** across **11 categories** · 75 verified · 26 open-source.
 
 > Only want open-source apps? See the sister list [Awesome OSS macOS](https://github.com/Awesome-llms-labs/awesome-oss-macos): 135 open-source Mac apps, every license verified.
 
