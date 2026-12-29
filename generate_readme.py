@@ -84,7 +84,7 @@ def main():
     lines.append("- [Excluded & retired](docs/excluded-and-retired.md) — apps we checked and rejected, with reasons.")
     lines.append("- [Changelog](CHANGELOG.md) — what changed in each release.\n")
     lines.append("## Contributing\n")
-    lines.append("See [CONTRIBUTING.md](CONTRIBUTING.md). Add entries to `data/apps.json`, then regenerate this README with `python3 generate_readme.py`.\n")
+    lines.append("See [CONTRIBUTING.md](CONTRIBUTING.md). Add entries to `data/apps.json` only; this README is regenerated automatically after each merge.\n")
     lines.append("## License\n")
     lines.append("MIT — see [LICENSE](LICENSE). The listed apps keep their own licenses.\n")
 

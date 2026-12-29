@@ -4,37 +4,49 @@ on:
   push:
     branches: [main]
   pull_request:
-  schedule:
-    # Monthly link-rot check, 1st of each month at 07:00 UTC
-    - cron: "0 7 1 * *"
   workflow_dispatch:
 
 jobs:
   links:
     name: Link check
+    # PRs check only links they add or change. Dead links already on main are
+    # reported by the weekly link-scan workflow (one issue) instead of failing
+    # unrelated PRs.
+    if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - name: Check links
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 2
+      - name: Collect links added or changed in this PR
+        id: urls
+        run: |
+          git diff --unified=0 HEAD^1 HEAD -- . ':(exclude).github' \
+            | grep '^+' | grep -v '^+++' \
+            | grep -oE 'https?://[^][[:space:]<>"`(){}|\\^]+' \
+            | sed -E 's/[.,;:!?*_]+$//' | sort -u > added-links.txt || true
+          echo "count=$(wc -l < added-links.txt)" >> "$GITHUB_OUTPUT"
+          echo "Links added or changed in this PR:"
+          cat added-links.txt
+      - name: Check added links
+        if: steps.urls.outputs.count != '0'
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --config .lychee.toml --no-progress './**/*.md'
+          token: ${{ secrets.GITHUB_TOKEN }}
+          args: --config .lychee.toml --no-progress added-links.txt
           fail: true
+          failIfEmpty: false
 
   data:
     name: Validate data files
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: Validate apps.json (schema, license/pricing consistency, clean URLs)
         run: python3 scripts/validate_data.py
-      - name: README.md must match generate_readme.py output
-        run: |
-          python3 generate_readme.py
-          if ! git diff --exit-code -- README.md; then
-            echo "::error file=README.md::README.md is generated. Edit data/apps.json, run 'python3 generate_readme.py', and commit the result. Do not edit README.md by hand."
-            exit 1
-          fi
+      # README.md is regenerated on main after merge by
+      # .github/workflows/regenerate-readme.yml, so PRs only edit
+      # data/apps.json and never need to rebase just to refresh totals.
