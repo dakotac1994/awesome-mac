@@ -310,6 +310,18 @@
     "verified_on": "2026-12-18"
   },
   {
+    "name": "Papack",
+    "description": "Native macOS utility that migrates apps and their data to an external drive and cleans caches and WeChat/QQ media, localized into 14 languages. Free and open source (GPL-3.0).",
+    "category": "system-performance",
+    "homepage": "https://papack.31tu.com",
+    "repo": "https://github.com/SSStingg/Papack",
+    "license": "GPL-3.0",
+    "pricing": "Open source",
+    "native": true,
+    "verified": true,
+    "verified_on": "2026-12-30"
+  },
+  {
     "name": "IINA",
     "description": "The modern open-source video player for macOS, built on mpv with a polished native Swift interface. Notable for its deep macOS integration: Picture-in-Picture, Force Touch, Touch Bar support, and a standalone music mode.",
     "category": "media-design",
