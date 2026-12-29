@@ -850,4 +850,17 @@
     "verified": true,
     "verified_on": "2026-12-04"
   }
+,
+  {
+    "name": "Notchi",
+    "description": "Local-first personal AI in the Mac notch (macOS 14+) with chat, web search, and connected apps in one conversation; managed models or bring your own key. Free forever if downloaded and claimed before 2026-12-31; then $19 one-time.",
+    "category": "ai-powered",
+    "homepage": "https://notch.website",
+    "repo": "https://github.com/cyrus-cai/notchi",
+    "license": "Commercial",
+    "pricing": "Paid (one-time)",
+    "native": true,
+    "verified": true,
+    "verified_on": "2026-12-30"
+  }
 ]
