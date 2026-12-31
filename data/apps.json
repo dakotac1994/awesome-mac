@@ -12,14 +12,14 @@
   },
   {
     "name": "Aloud",
-    "description": "Reads selected text, PDFs, screenshots and scans aloud on your Mac, using built-in Apple voices or an on-device Kokoro neural voice; you can also bring your own ElevenLabs API key for more voices.",
+    "description": "Reads selected text, PDFs, screenshots and scans aloud on your Mac, using built-in Apple voices or an on-device Kokoro neural voice that needs Apple silicon, macOS 15 or later, and a one-time model download; you can also bring your own ElevenLabs API key for more voices.",
     "category": "productivity",
     "homepage": "https://aloudapp.app",
     "license": "Commercial",
     "pricing": "Paid (one-time)",
     "native": true,
     "verified": true,
-    "verified_on": "2026-12-23"
+    "verified_on": "2026-12-31"
   },
   {
     "name": "Raycast",
