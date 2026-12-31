@@ -11,6 +11,17 @@
     "verified_on": "2026-10-06"
   },
   {
+    "name": "Aloud",
+    "description": "Reads selected text, PDFs, screenshots and scans aloud on your Mac, using built-in Apple voices or an on-device Kokoro neural voice that needs Apple silicon, macOS 15 or later, and a one-time model download; you can also bring your own ElevenLabs API key for more voices.",
+    "category": "productivity",
+    "homepage": "https://aloudapp.app",
+    "license": "Commercial",
+    "pricing": "Paid (one-time)",
+    "native": true,
+    "verified": true,
+    "verified_on": "2026-12-31"
+  },
+  {
     "name": "Raycast",
     "description": "Keyboard-first launcher with a large extension store, built-in window management, and optional AI; free tier with a Pro subscription for AI and cloud sync.",
     "category": "productivity",
