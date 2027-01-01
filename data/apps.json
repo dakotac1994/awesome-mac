@@ -759,6 +759,17 @@
     "verified_on": "2026-10-06"
   },
   {
+    "name": "NotchNook Pro",
+    "description": "Notch workspace for media, calendar, files and coding-agent approvals. Requires Apple silicon and offers lifetime or monthly licensing.",
+    "category": "utilities-menu-bar",
+    "homepage": "https://notchnook.pro/",
+    "license": "Commercial",
+    "pricing": "Paid (one-time)",
+    "native": true,
+    "verified": true,
+    "verified_on": "2027-01-01"
+  },
+  {
     "name": "Maccy",
     "description": "Lightweight, open-source clipboard manager for macOS written natively in Swift. Keeps a searchable history of everything you copy.",
     "category": "utilities-menu-bar",
